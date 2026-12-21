@@ -1,3 +1,15 @@
+<p align="center">
+  <img src="./assets/featured.gif" alt="Featured GIF" width="280" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img src="./assets/divider-dark.svg" alt="" width="100%" />
+  </picture>
+</p>
+
 ### About Me
 
 - 🌱 Computer Science beginner at **University of Information Technology (UIT — VNUHCM)**, Ho Chi Minh City
