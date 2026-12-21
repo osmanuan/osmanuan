@@ -1,35 +1,8 @@
-<!-- ThoCodeGoMo (@osmanuan) — Light / Dark GitHub Profile -->
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.png" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.png" />
-    <img src="./assets/hero-dark.png" alt="ThoCodeGoMo (@osmanuan)" width="100%" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Georgia&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=1100&amp;color=FBBF24&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Computer+Science+Explorer+%40+UIT+%E2%80%94+VNUHCM;Android+(Java)+%C2%B7+PostgreSQL+%C2%B7+Python+%26+ML;m%E1%BB%99t+th%E1%BA%BF+gi%E1%BB%9Bi%2C+t%C3%B4i+v%C3%A0+em" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Georgia&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=1100&amp;color=1E3A8A&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Computer+Science+Explorer+%40+UIT+%E2%80%94+VNUHCM;Android+(Java)+%C2%B7+PostgreSQL+%C2%B7+Python+%26+ML;m%E1%BB%99t+th%E1%BA%BF+gi%E1%BB%9Bi%2C+t%C3%B4i+v%C3%A0+em" />
-    <img src="https://readme-typing-svg.demolab.com?font=Georgia&amp;weight=600&amp;size=22&amp;duration=3200&amp;pause=1100&amp;color=FBBF24&amp;center=true&amp;vCenter=true&amp;width=680&amp;lines=Computer+Science+Explorer+%40+UIT+%E2%80%94+VNUHCM;Android+(Java)+%C2%B7+PostgreSQL+%C2%B7+Python+%26+ML;m%E1%BB%99t+th%E1%BA%BF+gi%E1%BB%9Bi%2C+t%C3%B4i+v%C3%A0+em" alt="Typing SVG" />
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" alt="" width="100%" />
-  </picture>
-</p>
-
 ### About Me
 
 - 🌱 Computer Science beginner at **University of Information Technology (UIT — VNUHCM)**, Ho Chi Minh City
 - 🛠️ Building and learning with **Android (Java)**, **PostgreSQL**, and **Python / Machine Learning**
-- 💬 *“một thế giới, tôi và em”*
-
+- 
 <br />
 
 ### Tech Stack
