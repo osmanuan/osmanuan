@@ -9,9 +9,8 @@
     </td>
     <td width="34%" align="center" valign="middle">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.png" />
-        <source media="(prefers-color-scheme: light)" srcset="./assets/portrait-light.png" />
-        <img src="./assets/portrait-dark.png" alt="Profile Artwork" width="230" />
+        <source srcset="./assets/portrait-light.png" />
+        <img src="./assets/portrait-light.png" alt="Profile Artwork" width="230" />
       </picture>
     </td>
   </tr>
