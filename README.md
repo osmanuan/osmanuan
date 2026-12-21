@@ -1,19 +1,21 @@
-<p align="center">
-  <img src="./assets/featured.gif" alt="Featured GIF" width="280" />
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-    <img src="./assets/divider-dark.svg" alt="" width="100%" />
-  </picture>
-</p>
-
-### About Me
-
-- 🌱 Computer Science beginner at **University of Information Technology (UIT — VNUHCM)**, Ho Chi Minh City
-- 🛠️ Building and learning with **Android (Java)**, **PostgreSQL**, and **Python / Machine Learning**
+<table align="center" width="100%">
+  <tr>
+    <td width="66%" valign="middle">
+      <h3>About Me</h3>
+      <ul>
+        <li>🌱 Computer Science beginner at <b>University of Information Technology (UIT — VNUHCM)</b>, Ho Chi Minh City</li>
+        <li>🛠️ Building and learning with <b>Android (Java)</b>, <b>PostgreSQL</b>, and <b>Python / Machine Learning</b></li>
+      </ul>
+    </td>
+    <td width="34%" align="center" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/portrait-dark.png" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/portrait-light.png" />
+        <img src="./assets/portrait-dark.png" alt="Profile Artwork" width="230" />
+      </picture>
+    </td>
+  </tr>
+</table>
 <br />
 
 ### Tech Stack
@@ -56,13 +58,20 @@
 
 <h3 align="center">Contributions</h3>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake-light.svg" />
-    <img src="./assets/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
-  </picture>
-</p>
+<table align="center" width="100%">
+  <tr>
+    <td width="74%" valign="middle">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="./assets/github-snake-dark.svg" />
+        <source media="(prefers-color-scheme: light)" srcset="./assets/github-snake-light.svg" />
+        <img src="./assets/github-snake-dark.svg" alt="Contribution Snake" width="100%" />
+      </picture>
+    </td>
+    <td width="26%" align="center" valign="middle">
+      <img src="./assets/featured.gif" alt="Featured GIF" width="180" />
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <picture>
