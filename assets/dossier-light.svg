@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="304" viewBox="0 0 900 304" fill="none">
+  <defs>
+    <linearGradient id="cardBg-light" x1="0" y1="0" x2="900" y2="304" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF2F9"/>
+    </linearGradient>
+    <linearGradient id="accentBar-light" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="50%" stop-color="#1E3A8A"/>
+      <stop offset="100%" stop-color="#2563EB"/>
+    </linearGradient>
+    <linearGradient id="scanGrad-light" x1="0" y1="0" x2="0" y2="44" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#3B82F6" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="cardClip-light">
+      <rect x="6" y="6" width="888" height="292" rx="14"/>
+    </clipPath>
+  </defs>
+  <style>
+    .liveDot-light { animation: livePulse-light 2s ease-in-out infinite; }
+    .scanLine-light { animation: scanMove-light 6.5s linear infinite; }
+    @keyframes livePulse-light {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes scanMove-light {
+      0% { transform: translateY(48px); }
+      100% { transform: translateY(310px); }
+    }
+  </style>
+
+  <!-- Base Card -->
+  <rect x="6" y="6" width="888" height="292" rx="14" fill="url(#cardBg-light)" stroke="#CBD5E1" stroke-width="1.4"/>
+  <rect x="13" y="13" width="874" height="278" rx="9" stroke="#93C5FD" stroke-opacity="0.45" stroke-width="1"/>
+
+  <!-- Subtle Animated Scanline -->
+  <g clip-path="url(#cardClip-light)">
+    <rect x="6" y="6" width="888" height="48" fill="#E8F0FC"/>
+    <rect x="6" y="6" width="888" height="3" fill="url(#accentBar-light)"/>
+    <rect class="scanLine-light" x="6" y="0" width="888" height="44" fill="url(#scanGrad-light)"/>
+  </g>
+
+  <!-- Header -->
+  <text x="34" y="36" fill="#1E3A8A" font-family="'Segoe UI', system-ui, monospace" font-size="13" font-weight="700" letter-spacing="1.8">CASE FILE // 001 — THOCODEGOMO</text>
+  <text x="34" y="48" fill="#475569" font-family="'Consolas', monospace" font-size="10.5" letter-spacing="0.8">PERSONA I · ASHLEY  ·  @osmanuan</text>
+
+  <!-- Live Status Pill -->
+  <rect x="646" y="19" width="222" height="24" rx="12" fill="#FFFFFF" stroke="#BFDBFE" stroke-width="1"/>
+  <circle class="liveDot-light" cx="662" cy="31" r="4" fill="#16A34A"/>
+  <text x="674" y="35" fill="#0F172A" font-family="'Consolas', monospace" font-size="10.5" font-weight="700" letter-spacing="0.6">ACTIVE · HO CHI MINH CITY</text>
+
+  <!-- Header Separator -->
+  <line x1="28" y1="54" x2="872" y2="54" stroke="#93C5FD" stroke-opacity="0.35" stroke-width="1"/>
+
+  <!-- Vertical Center Column Divider -->
+  <line x1="450" y1="76" x2="450" y2="236" stroke="#93C5FD" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- LEFT COLUMN: Identity -->
+  <text x="36" y="88" fill="#1D4ED8" font-family="'Consolas', monospace" font-size="11" font-weight="700" letter-spacing="1.5">◈ IDENTITY DOSSIER</text>
+
+  <text x="36" y="120" fill="#475569" font-family="'Consolas', monospace" font-size="12">Alias</text>
+  <text x="140" y="120" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">ThoCodeGoMo (@osmanuan)</text>
+
+  <text x="36" y="152" fill="#475569" font-family="'Consolas', monospace" font-size="12">Role</text>
+  <text x="140" y="152" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">CS Beginner &amp; Explorer</text>
+
+  <text x="36" y="184" fill="#475569" font-family="'Consolas', monospace" font-size="12">Academy</text>
+  <text x="140" y="184" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">UIT — VNUHCM</text>
+
+  <text x="36" y="216" fill="#475569" font-family="'Consolas', monospace" font-size="12">Location</text>
+  <text x="140" y="216" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">Ho Chi Minh City, Vietnam</text>
+
+  <!-- RIGHT COLUMN: Arsenal -->
+  <text x="478" y="88" fill="#1D4ED8" font-family="'Consolas', monospace" font-size="11" font-weight="700" letter-spacing="1.5">◈ TECHNICAL FOCUS</text>
+
+  <text x="478" y="120" fill="#475569" font-family="'Consolas', monospace" font-size="12">Mobile</text>
+  <text x="582" y="120" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">Android (Java + XML)</text>
+
+  <text x="478" y="152" fill="#475569" font-family="'Consolas', monospace" font-size="12">Database</text>
+  <text x="582" y="152" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">PostgreSQL &amp; Relational SQL</text>
+
+  <text x="478" y="184" fill="#475569" font-family="'Consolas', monospace" font-size="12">AI / Data</text>
+  <text x="582" y="184" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">Python &amp; Machine Learning</text>
+
+  <text x="478" y="216" fill="#475569" font-family="'Consolas', monospace" font-size="12">Side Craft</text>
+  <text x="582" y="216" fill="#0F172A" font-family="'Segoe UI', sans-serif" font-size="13.5" font-weight="600">C++ / CMake &amp; Spring Boot</text>
+
+  <!-- Bottom Motto Ribbon -->
+  <line x1="28" y1="244" x2="872" y2="244" stroke="#93C5FD" stroke-opacity="0.3" stroke-width="1"/>
+  <text x="450" y="271" text-anchor="middle" fill="#1E40AF" font-family="'Georgia', 'Palatino Linotype', serif" font-size="15.5" font-style="italic" letter-spacing="0.4">“một thế giới, tôi và em”  —  learning by building, one case file at a time</text>
+
+  <!-- Corner diamonds -->
+  <polygon points="13,13 18,13 13,18" fill="#1E3A8A"/>
+  <polygon points="887,13 882,13 887,18" fill="#1E3A8A"/>
+  <polygon points="13,291 18,291 13,286" fill="#1E3A8A"/>
+  <polygon points="887,291 882,291 887,286" fill="#1E3A8A"/>
+</svg>

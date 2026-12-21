@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="126" viewBox="0 0 1200 126" fill="none">
+  <defs>
+    <linearGradient id="fBg-light" x1="0" y1="0" x2="1200" y2="126" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5FB"/>
+      <stop offset="50%" stop-color="#E2ECFB"/>
+      <stop offset="100%" stop-color="#F1F5FB"/>
+    </linearGradient>
+    <linearGradient id="fLine-light" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#93C5FD" stop-opacity="0"/>
+      <stop offset="30%" stop-color="#93C5FD" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#1E3A8A" stop-opacity="1"/>
+      <stop offset="70%" stop-color="#93C5FD" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#93C5FD" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .f1-light { animation: floatY-light 4.2s ease-in-out infinite; }
+    .f2-light { animation: floatY-light 3.6s ease-in-out 0.9s infinite; }
+    .f3-light { animation: floatY-light 5.0s ease-in-out 1.7s infinite; }
+    @keyframes floatY-light {
+      0%, 100% { transform: translateY(0px); opacity: 0.35; }
+      50% { transform: translateY(-10px); opacity: 1; }
+    }
+  </style>
+  <rect x="0" y="0" width="1200" height="126" rx="14" fill="url(#fBg-light)"/>
+  <path d="M0,92 C220,58 380,118 600,86 C820,54 980,116 1200,84 L1200,126 L0,126 Z" fill="#BFDBFE" fill-opacity="0.24"/>
+  <path d="M0,104 C260,76 460,124 720,96 C940,72 1080,114 1200,98 L1200,126 L0,126 Z" fill="#93C5FD" fill-opacity="0.16"/>
+  <line x1="80" y1="20" x2="1120" y2="20" stroke="url(#fLine-light)" stroke-width="1.2"/>
+
+  <!-- Floating Motes -->
+  <circle class="f1-light" cx="150" cy="70" r="2.8" fill="#2563EB"/>
+  <circle class="f2-light" cx="245" cy="48" r="2.0" fill="#1E3A8A"/>
+  <circle class="f3-light" cx="355" cy="82" r="2.5" fill="#2563EB"/>
+  <circle class="f2-light" cx="850" cy="80" r="2.4" fill="#2563EB"/>
+  <circle class="f1-light" cx="955" cy="48" r="2.2" fill="#1E3A8A"/>
+  <circle class="f3-light" cx="1050" cy="72" r="2.8" fill="#2563EB"/>
+
+  <!-- Signature Sign-off -->
+  <text x="600" y="60" text-anchor="middle" fill="#1E3A8A" font-family="'Georgia', 'Palatino Linotype', serif" font-size="22" font-style="italic" letter-spacing="1.2">✦  một thế giới, tôi và em  ✦</text>
+  <text x="600" y="90" text-anchor="middle" fill="#475569" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" letter-spacing="0.4">Thanks for stepping into Silvernia — toggle GitHub Light / Dark mode to experience both sides</text>
+</svg>
