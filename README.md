@@ -2,7 +2,6 @@
 
 - 🌱 Computer Science beginner at **University of Information Technology (UIT — VNUHCM)**, Ho Chi Minh City
 - 🛠️ Building and learning with **Android (Java)**, **PostgreSQL**, and **Python / Machine Learning**
-- 
 <br />
 
 ### Tech Stack
