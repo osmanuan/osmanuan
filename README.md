@@ -32,21 +32,6 @@
 
 <br />
 
-### Projects
-
-<table align="center" width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📱 <a href="https://github.com/osmanuan/Do-An-NT118">StudyY (Do-An-NT118)</a></h4>
-      <p>Group-study Android app built with <b>Java</b>, <b>PostgreSQL</b>, and <b>Spring Boot</b> — featuring study sessions, flashcards, quizzes, group chat, and online study rooms.</p>
-    </td>
-    <td width="50%" valign="top">
-      <h4>⏱️ <a href="https://github.com/osmanuan/Application_Timer">Application Timer</a></h4>
-      <p>Lightweight desktop application time tracker built with <b>C++</b> and <b>CMake</b>.</p>
-    </td>
-  </tr>
-</table>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
