@@ -1,6 +1,6 @@
 <table align="center" width="100%">
   <tr>
-    <td width="66%" valign="middle">
+    <td width="66%">
       <h3>About Me</h3>
       <ul>
         <li>🌱 Computer Science beginner at <b>University of Information Technology (UIT — VNUHCM)</b>, Ho Chi Minh City</li>
